@@ -18,8 +18,8 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |cat5-tool.cwl|Done|
 |conflict-wf.cwl||
 |count-lines10-wf.cwl|Done|
-|count-lines11-wf.cwl||
-|count-lines12-wf.cwl||
+|count-lines11-wf.cwl|Done|
+|count-lines12-wf.cwl|Done|
 |count-lines1-wf.cwl|Done|
 |count-lines2-wf.cwl|Done|
 |count-lines3-wf.cwl|Done|
