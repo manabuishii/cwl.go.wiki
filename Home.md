@@ -34,9 +34,9 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |dir3.cwl|Done|
 |dir4.cwl|Done|
 |dir5.cwl|Done|
-|dir6.cwl||
-|dir7.cwl||
-|dir.cwl||
+|dir6.cwl|Done|
+|dir7.cwl|Done|
+|dir.cwl|Done|
 |docker-array-secondaryfiles.cwl||
 |docker-output-dir.cwl||
 |dynresreq.cwl||
