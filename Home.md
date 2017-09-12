@@ -1,5 +1,8 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
+`9/103` is Done
+(all test case is `111`. 103 means number of `*.cwl`)
+
 | CWL File | Test |
 |:-----------|------------:|
 |basename-fields-test.cwl||
@@ -100,7 +103,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |template-tool.cwl||
 |test-cwl-out2.cwl||
 |test-cwl-out.cwl||
-|tmap-tool.cwl||
+|tmap-tool.cwl|Done|
 |wc2-tool.cwl||
 |wc3-tool.cwl||
 |wc4-tool.cwl||
