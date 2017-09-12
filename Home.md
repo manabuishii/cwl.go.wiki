@@ -14,7 +14,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |cat3-tool.cwl|Done|
 |cat3-tool-mediumcut.cwl|Done|
 |cat3-tool-shortcut.cwl|Done|
-|cat4-tool.cwl||
+|cat4-tool.cwl|Done|
 |cat5-tool.cwl||
 |conflict-wf.cwl||
 |count-lines10-wf.cwl||
