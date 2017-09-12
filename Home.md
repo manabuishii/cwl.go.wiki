@@ -20,7 +20,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |count-lines10-wf.cwl||
 |count-lines11-wf.cwl||
 |count-lines12-wf.cwl||
-|count-lines1-wf.cwl||
+|count-lines1-wf.cwl|Done|
 |count-lines2-wf.cwl||
 |count-lines3-wf.cwl||
 |count-lines4-wf.cwl||
