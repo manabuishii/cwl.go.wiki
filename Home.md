@@ -9,7 +9,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |basename-fields-test.cwl||
 |binding-test.cwl|Done|
 |bwa-mem-tool.cwl|Done|
-|cat1-testcli.cwl||
+|cat1-testcli.cwl|Done|
 |cat3-nodocker.cwl|Done|
 |cat3-tool.cwl|Done|
 |cat3-tool-mediumcut.cwl|Done|
