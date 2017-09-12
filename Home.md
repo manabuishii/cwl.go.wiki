@@ -1,6 +1,6 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`30/103` is Done.
+`36/103` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
@@ -30,10 +30,10 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |count-lines8-wf.cwl|Done|
 |count-lines9-wf.cwl|Done|
 |default_path.cwl|Done|
-|dir2.cwl||
-|dir3.cwl||
-|dir4.cwl||
-|dir5.cwl||
+|dir2.cwl|Done|
+|dir3.cwl|Done|
+|dir4.cwl|Done|
+|dir5.cwl|Done|
 |dir6.cwl||
 |dir7.cwl||
 |dir.cwl||
