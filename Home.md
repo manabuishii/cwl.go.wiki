@@ -26,9 +26,9 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |count-lines4-wf.cwl|Done|
 |count-lines5-wf.cwl|Done|
 |count-lines6-wf.cwl|Done|
-|count-lines7-wf.cwl||
-|count-lines8-wf.cwl||
-|count-lines9-wf.cwl||
+|count-lines7-wf.cwl|Done|
+|count-lines8-wf.cwl|Done|
+|count-lines9-wf.cwl|Done|
 |default_path.cwl|Done|
 |dir2.cwl||
 |dir3.cwl||
@@ -45,7 +45,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |env-tool1.cwl|Done|
 |env-tool2.cwl|Done|
 |envvar2.cwl||
-|envvar.cwl||
+|envvar.cwl|Done|
 |env-wf1.cwl|Done|
 |env-wf2.cwl||
 |env-wf3.cwl||
