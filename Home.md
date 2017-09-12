@@ -1,6 +1,6 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`36/103` is Done.
+`42/103` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
