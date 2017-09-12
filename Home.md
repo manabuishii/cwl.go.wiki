@@ -59,7 +59,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |initialwork-path.cwl||
 |inline-js.cwl||
 |js-expr-req-wf.cwl||
-|metadata.cwl||
+|metadata.cwl|Done|
 |nameroot.cwl||
 |nested-array.cwl||
 |null-defined.cwl||
