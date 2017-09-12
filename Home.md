@@ -54,9 +54,9 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |formattest3.cwl|Done|
 |formattest.cwl|Done|
 |glob-expr-list.cwl||
-|imported-hint.cwl||
+|imported-hint.cwl|Done|
 |initialworkdirrequirement-docker-out.cwl||
-|initialwork-path.cwl||
+|initialwork-path.cwl|Done|
 |inline-js.cwl||
 |js-expr-req-wf.cwl||
 |metadata.cwl|Done|
