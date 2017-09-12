@@ -53,7 +53,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |formattest2.cwl|Done|
 |formattest3.cwl|Done|
 |formattest.cwl|Done|
-|glob-expr-list.cwl||
+|glob-expr-list.cwl|Done|
 |imported-hint.cwl|Done|
 |initialworkdirrequirement-docker-out.cwl||
 |initialwork-path.cwl|Done|
