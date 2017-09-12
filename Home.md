@@ -1,6 +1,6 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`26/103` is Done.
+`28/103` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
@@ -17,7 +17,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |cat4-tool.cwl|Done|
 |cat5-tool.cwl|Done|
 |conflict-wf.cwl||
-|count-lines10-wf.cwl||
+|count-lines10-wf.cwl|Done|
 |count-lines11-wf.cwl||
 |count-lines12-wf.cwl||
 |count-lines1-wf.cwl|Done|
@@ -44,7 +44,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |echo-tool.cwl||
 |env-tool1.cwl|Done|
 |env-tool2.cwl|Done|
-|envvar2.cwl||
+|envvar2.cwl|Done|
 |envvar.cwl|Done|
 |env-wf1.cwl|Done|
 |env-wf2.cwl||
