@@ -50,9 +50,9 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |env-wf2.cwl|Done|
 |env-wf3.cwl|Done|
 |file-literal-ex.cwl||
-|formattest2.cwl||
-|formattest3.cwl||
-|formattest.cwl||
+|formattest2.cwl|Done|
+|formattest3.cwl|Done|
+|formattest.cwl|Done|
 |glob-expr-list.cwl||
 |imported-hint.cwl||
 |initialworkdirrequirement-docker-out.cwl||
