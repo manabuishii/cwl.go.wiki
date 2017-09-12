@@ -1,6 +1,6 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`28/103` is Done.
+`30/103` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
@@ -47,8 +47,8 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |envvar2.cwl|Done|
 |envvar.cwl|Done|
 |env-wf1.cwl|Done|
-|env-wf2.cwl||
-|env-wf3.cwl||
+|env-wf2.cwl|Done|
+|env-wf3.cwl|Done|
 |file-literal-ex.cwl||
 |formattest2.cwl||
 |formattest3.cwl||
