@@ -23,9 +23,9 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |count-lines1-wf.cwl|Done|
 |count-lines2-wf.cwl|Done|
 |count-lines3-wf.cwl|Done|
-|count-lines4-wf.cwl||
-|count-lines5-wf.cwl||
-|count-lines6-wf.cwl||
+|count-lines4-wf.cwl|Done|
+|count-lines5-wf.cwl|Done|
+|count-lines6-wf.cwl|Done|
 |count-lines7-wf.cwl||
 |count-lines8-wf.cwl||
 |count-lines9-wf.cwl||
