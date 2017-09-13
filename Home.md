@@ -68,8 +68,8 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |optional-output.cwl|Done|
 |params2.cwl|Done|
 |params.cwl|Done|
-|parseInt-tool.cwl||
-|record-output.cwl||
+|parseInt-tool.cwl|Done|
+|record-output.cwl|Done|
 |recursive-input-directory.cwl||
 |rename.cwl|Done|
 |revsort.cwl||
