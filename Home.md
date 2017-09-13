@@ -60,9 +60,9 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |inline-js.cwl|Done|
 |js-expr-req-wf.cwl|Done|
 |metadata.cwl|Done|
-|nameroot.cwl||
-|nested-array.cwl||
-|null-defined.cwl||
+|nameroot.cwl|Done|
+|nested-array.cwl|Done|
+|null-defined.cwl|Done|
 |null-expression1-tool.cwl||
 |null-expression2-tool.cwl||
 |optional-output.cwl||
