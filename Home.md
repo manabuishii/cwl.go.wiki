@@ -74,7 +74,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |rename.cwl|Done|
 |revsort.cwl||
 |revsort-packed.cwl|Done|
-|revtool.cwl||
+|revtool.cwl|Done|
 |scatter-valueFrom-tool.cwl|Done|
 |scatter-valuefrom-wf1.cwl||
 |scatter-valuefrom-wf2.cwl||
