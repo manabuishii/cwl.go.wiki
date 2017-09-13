@@ -1,6 +1,6 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`42/103` is Done.
+`47/103` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
@@ -57,8 +57,8 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |imported-hint.cwl|Done|
 |initialworkdirrequirement-docker-out.cwl||
 |initialwork-path.cwl|Done|
-|inline-js.cwl||
-|js-expr-req-wf.cwl||
+|inline-js.cwl|Done|
+|js-expr-req-wf.cwl|Done|
 |metadata.cwl|Done|
 |nameroot.cwl||
 |nested-array.cwl||
