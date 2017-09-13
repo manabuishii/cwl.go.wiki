@@ -63,11 +63,11 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |nameroot.cwl|Done|
 |nested-array.cwl|Done|
 |null-defined.cwl|Done|
-|null-expression1-tool.cwl||
-|null-expression2-tool.cwl||
-|optional-output.cwl||
-|params2.cwl||
-|params.cwl||
+|null-expression1-tool.cwl|Done|
+|null-expression2-tool.cwl|Done|
+|optional-output.cwl|Done|
+|params2.cwl|Done|
+|params.cwl|Done|
 |parseInt-tool.cwl||
 |record-output.cwl||
 |recursive-input-directory.cwl||
