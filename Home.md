@@ -71,9 +71,9 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |parseInt-tool.cwl||
 |record-output.cwl||
 |recursive-input-directory.cwl||
-|rename.cwl||
+|rename.cwl|Done|
 |revsort.cwl||
-|revsort-packed.cwl||
+|revsort-packed.cwl|Done|
 |revtool.cwl||
 |scatter-valueFrom-tool.cwl|Done|
 |scatter-valuefrom-wf1.cwl||
