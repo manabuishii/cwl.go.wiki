@@ -72,7 +72,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |record-output.cwl|Done|
 |recursive-input-directory.cwl||
 |rename.cwl|Done|
-|revsort.cwl||
+|revsort.cwl|Done|
 |revsort-packed.cwl|Done|
 |revtool.cwl|Done|
 |scatter-valueFrom-tool.cwl|Done|
