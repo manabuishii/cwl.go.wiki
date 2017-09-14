@@ -78,10 +78,10 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |scatter-valueFrom-tool.cwl|Done|
 |scatter-valuefrom-wf1.cwl|Done|
 |scatter-valuefrom-wf2.cwl|Done|
-|scatter-valuefrom-wf3.cwl||
-|scatter-valuefrom-wf4.cwl||
-|scatter-valuefrom-wf5.cwl||
-|scatter-valuefrom-wf6.cwl||
+|scatter-valuefrom-wf3.cwl|Done|
+|scatter-valuefrom-wf4.cwl|Done|
+|scatter-valuefrom-wf5.cwl|Done|
+|scatter-valuefrom-wf6.cwl|Done|
 |scatter-wf1.cwl||
 |scatter-wf2.cwl||
 |scatter-wf3.cwl||
