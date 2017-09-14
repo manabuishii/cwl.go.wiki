@@ -102,8 +102,8 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |step-valuefrom-wf.cwl||
 |sum-wf.cwl||
 |template-tool.cwl| Done |
-|test-cwl-out2.cwl||
-|test-cwl-out.cwl||
+|test-cwl-out2.cwl|Done|
+|test-cwl-out.cwl|Done|
 |tmap-tool.cwl|Done|
 |wc2-tool.cwl|Done|
 |wc3-tool.cwl|Done|
