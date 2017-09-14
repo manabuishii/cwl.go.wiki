@@ -105,7 +105,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |test-cwl-out2.cwl||
 |test-cwl-out.cwl||
 |tmap-tool.cwl|Done|
-|wc2-tool.cwl||
-|wc3-tool.cwl||
-|wc4-tool.cwl||
-|wc-tool.cwl||
+|wc2-tool.cwl|Done|
+|wc3-tool.cwl|Done|
+|wc4-tool.cwl|Done|
+|wc-tool.cwl|Done|
