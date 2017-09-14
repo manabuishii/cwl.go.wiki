@@ -109,3 +109,4 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |wc3-tool.cwl|Done|
 |wc4-tool.cwl|Done|
 |wc-tool.cwl|Done|
+|writable-dir.cwl|Done|
