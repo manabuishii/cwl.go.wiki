@@ -1,6 +1,6 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`96/104` is Done.
+`97/104` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
@@ -100,7 +100,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |step-valuefrom2-wf.cwl|Done|
 |step-valuefrom3-wf.cwl|Done|
 |step-valuefrom-wf.cwl|Done|
-|sum-wf.cwl||
+|sum-wf.cwl|Done|
 |template-tool.cwl| Done |
 |test-cwl-out2.cwl|Done|
 |test-cwl-out.cwl|Done|
