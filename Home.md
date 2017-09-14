@@ -1,6 +1,6 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`85/104` is Done.
+`89/104` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
@@ -89,10 +89,10 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |schemadef-tool.cwl|Done|
 |schemadef-wf.cwl|Done|
 |search.cwl|Done|
-|shellchar2.cwl||
-|shellchar.cwl||
-|shelltest.cwl||
-|sorttool.cwl||
+|shellchar2.cwl|Done|
+|shellchar.cwl|Done|
+|shelltest.cwl|Done|
+|sorttool.cwl|Done|
 |stagefile.cwl||
 |stderr.cwl||
 |stderr-mediumcut.cwl||
