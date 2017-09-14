@@ -1,6 +1,6 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`84/104` is Done.
+`85/104` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
@@ -88,7 +88,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |scatter-wf4.cwl|Done|
 |schemadef-tool.cwl|Done|
 |schemadef-wf.cwl|Done|
-|search.cwl||
+|search.cwl|Done|
 |shellchar2.cwl||
 |shellchar.cwl||
 |shelltest.cwl||
