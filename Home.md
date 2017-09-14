@@ -70,7 +70,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |params.cwl|Done|
 |parseInt-tool.cwl|Done|
 |record-output.cwl|Done|
-|recursive-input-directory.cwl||
+|recursive-input-directory.cwl|Done|
 |rename.cwl|Done|
 |revsort.cwl|Done|
 |revsort-packed.cwl|Done|
