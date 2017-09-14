@@ -1,6 +1,6 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`99/104` is Done.
+`100/104` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
@@ -39,7 +39,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |dir.cwl|Done|
 |docker-array-secondaryfiles.cwl||
 |docker-output-dir.cwl||
-|dynresreq.cwl||
+|dynresreq.cwl|Done|
 |echo-file-tool.cwl|Done|
 |echo-tool.cwl|Done|
 |env-tool1.cwl|Done|
