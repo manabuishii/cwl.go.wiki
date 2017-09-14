@@ -1,6 +1,6 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`72/104` is Done.
+`74/104` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
@@ -76,8 +76,8 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |revsort-packed.cwl|Done|
 |revtool.cwl|Done|
 |scatter-valueFrom-tool.cwl|Done|
-|scatter-valuefrom-wf1.cwl||
-|scatter-valuefrom-wf2.cwl||
+|scatter-valuefrom-wf1.cwl|Done|
+|scatter-valuefrom-wf2.cwl|Done|
 |scatter-valuefrom-wf3.cwl||
 |scatter-valuefrom-wf4.cwl||
 |scatter-valuefrom-wf5.cwl||
