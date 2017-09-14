@@ -40,8 +40,8 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 |docker-array-secondaryfiles.cwl||
 |docker-output-dir.cwl||
 |dynresreq.cwl||
-|echo-file-tool.cwl||
-|echo-tool.cwl||
+|echo-file-tool.cwl|Done|
+|echo-tool.cwl|Done|
 |env-tool1.cwl|Done|
 |env-tool2.cwl|Done|
 |envvar2.cwl|Done|
