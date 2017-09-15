@@ -1,12 +1,12 @@
 Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
-`103/104` is Done.
+`104/104` is Done.
 
 (all test case is `111`. 103 means number of `*.cwl`)
 
 | CWL File | Test |
 |:-----------|------------:|
-|basename-fields-test.cwl||
+|basename-fields-test.cwl|Done|
 |binding-test.cwl|Done|
 |bwa-mem-tool.cwl|Done|
 |cat1-testcli.cwl|Done|
