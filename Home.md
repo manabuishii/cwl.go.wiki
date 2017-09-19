@@ -2,7 +2,7 @@ Table of `cwl/v1.0/v1.0/*.cwl` and test.
 
 `104/104` is Done.
 
-(all test case is `111`. 103 means number of `*.cwl`)
+(all test case is `111`. 104 means number of `*.cwl`)
 
 | CWL File | Test |
 |:-----------|------------:|
